@@ -1,0 +1,36 @@
+#EXTM3U
+
+# --- ULUSAL TV KANALLARI ---
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/512px-TRT_1_logo_%282021-%29.svg.png" group-title="Ulusal TV",TRT 1 HD
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/TRT_Haber_logo_%282020%29.svg/512px-TRT_Haber_logo_%282020%29.svg.png" group-title="Haber TV",TRT Haber HD
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/TRT_Spor_logo_%282022%29.svg/512px-TRT_Spor_logo_%282022%29.svg.png" group-title="Spor TV",TRT Spor HD
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRT Belgesel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/TRT_Belgesel_logo_%282019%29.svg/512px-TRT_Belgesel_logo_%282019%29.svg.png" group-title="Belgesel TV",TRT Belgesel HD
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Çocuk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/TRT_%C3%87ocuk_logo_%282021%29.svg/512px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="Çocuk TV",TRT Çocuk HD
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+
+# --- ULUSAL RADYO KANALLARI ---
+#EXTINF:-1 tvg-id="TRTFM.tr" tvg-name="TRT FM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/TRT_FM_logo.svg/512px-TRT_FM_logo.svg.png" group-title="Ulusal Radyo" radio="true",TRT FM
+https://rd-trtfm.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTTurku.tr" tvg-name="TRT Türkü" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/TRT_T%C3%BCrk%C3%BC_logo.svg/512px-TRT_T%C3%BCrk%C3%BC_logo.svg.png" group-title="Türkü & Halk Müziği" radio="true",TRT Türkü
+https://rd-trtturku.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTNagme.tr" tvg-name="TRT Nağme" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/TRT_Na%C4%9Fme_logo.svg/512px-TRT_Na%C4%9Fme_logo.svg.png" group-title="Türk Sanat Müziği" radio="true",TRT Nağme
+https://rd-trtnagme.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="KralFM.tr" tvg-name="Kral FM" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/1/12/Kral_FM_logosu.png" group-title="Arabesk & Fantezi" radio="true",Kral FM
+https://ssldyg.radyotvonline.com/smil/smil:kralfm.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KralPop.tr" tvg-name="Kral Pop" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/5/55/Kral_Pop_logosu.png" group-title="Pop Radyo" radio="true",Kral Pop Radyo
+https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AlemFM.tr" tvg-name="Alem FM" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/6/6c/Alem_FM_logosu.png" group-title="Ulusal Radyo" radio="true",Alem FM
+https://turkmedya.radyotvonline.com/turkmedya/alemfm.stream/playlist.m3u8
